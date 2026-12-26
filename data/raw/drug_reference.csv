@@ -1,0 +1,9 @@
+entity,field,scope,value,source,locator,url,source_id,tier
+AKEEGA / niraparib,named_descriptor,US label 2025-12,PARP inhibitor,FDA label 216793s001,Highlights page 1,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216793s001lbl.pdf#page=1,FDA-216793-S001,1
+AKEEGA / abiraterone acetate,named_descriptor,US label 2025-12,CYP17 inhibitor,FDA label 216793s001,Highlights page 1,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216793s001lbl.pdf#page=1,FDA-216793-S001,1
+AKEEGA,initial_us_date,US NDA216793 original,2023-08-11,FDA original approval package,Cover page 1,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/216793Orig1s000Approv.pdf#page=1,FDA-216793-ORIG,1
+AKEEGA,approval_year,US NDA216793 original,2023,FDA original approval package,Cover page 1,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/216793Orig1s000Approv.pdf#page=1,FDA-216793-ORIG,1
+AKEEGA / niraparib,mechanism,US label 2025-12,PARP inhibition,FDA label 216793s001,Section 12.1,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216793s001lbl.pdf#page=1,FDA-216793-S001,1
+AKEEGA / abiraterone acetate,mechanism,US label 2025-12,CYP17 inhibition,FDA label 216793s001,Section 12.1,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216793s001lbl.pdf#page=1,FDA-216793-S001,1
+AKEEGA,indication,US label 2025-12,adults / mCRPC / deleterious or suspected deleterious BRCA mutation / with prednisone / FDA-approved test,FDA label 216793s001,"Section 1, mCRPC",https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216793s001lbl.pdf#page=1,FDA-216793-S001,1
+AKEEGA,indication,US label 2025-12,adults / mCSPC / deleterious or suspected deleterious BRCA2 mutation / with prednisone / FDA-approved test,FDA label 216793s001,"Section 1, mCSPC",https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216793s001lbl.pdf#page=1,FDA-216793-S001,1

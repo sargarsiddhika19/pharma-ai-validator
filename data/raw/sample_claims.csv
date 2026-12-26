@@ -1,0 +1,13 @@
+id,claim,entity,field,scope,value,complete
+C01,The AKEEGA highlights identify niraparib as a PARP inhibitor.,AKEEGA / niraparib,named_descriptor,US label 2025-12,PARP inhibitor,Y
+C02,The AKEEGA highlights identify abiraterone acetate as the PARP inhibitor.,AKEEGA / abiraterone acetate,named_descriptor,US label 2025-12,PARP inhibitor,Y
+C03,AKEEGA received its original US approval on August 11 2023.,AKEEGA,initial_us_date,US NDA216793 original,2023-08-11,Y
+C04,MAGNITUDE (NCT03748641) is a Phase 2 trial.,NCT03748641,design_phase,MAGNITUDE protocol amendment 6,Phase 2,Y
+C05,The AKEEGA highlights list niraparib as an inhibitor.,AKEEGA / niraparib,named_descriptor,US label 2025-12,inhibitor,N
+C06,DemoBrand held 28% of the fictional market in 2025.,DemoBrand,market_share,Demo market 2025,28%,Y
+C07,The AKEEGA highlights identify abiraterone acetate as a CYP17 inhibitor.,AKEEGA / abiraterone acetate,named_descriptor,US label 2025-12,CYP17 inhibitor,Y
+C08,The AKEEGA highlights call niraparib a DNA repair drug.,AKEEGA / niraparib,named_descriptor,US label 2025-12,DNA repair drug,Y
+C09,Alpha had 28% share of Demo US in 2025.,Alpha,market_share,Demo US 2025,28%,Y
+C10,Alpha sales grew at 25% CAGR from 2023 to 2025 in Demo US.,Alpha,cagr,Demo US 2023-2025,25%,Y
+C11,The US label lists AKEEGA for mCSPC.,AKEEGA,indication,US label 2025-12,mCSPC,N
+C12,Demo US sales totalled USD 100 million in 2025.,Market,total,Demo US 2025,100 USD million,Y

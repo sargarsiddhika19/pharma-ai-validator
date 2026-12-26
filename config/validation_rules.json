@@ -1,0 +1,10 @@
+{
+  "version": "2.0",
+  "required_sources": {"tier_1": 1, "independent_tier_2": 2},
+  "period_change_alert_percent": 20,
+  "unknown_value": "XX",
+  "human_review_required": ["Partial", "Contradicted", "No source"],
+  "request_timeout_seconds": 10,
+  "max_live_requests": 8,
+  "max_claims": 100
+}

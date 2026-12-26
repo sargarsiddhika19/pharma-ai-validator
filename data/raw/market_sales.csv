@@ -1,0 +1,10 @@
+market,year,brand,sales,unit,source_id
+Demo US,2023,Alpha,16,USD million,SIM-23
+Demo US,2023,Beta,44,USD million,SIM-23
+Demo US,2023,Gamma,20,USD million,SIM-23
+Demo US,2024,Alpha,20,USD million,SIM-24
+Demo US,2024,Beta,50,USD million,SIM-24
+Demo US,2024,Gamma,20,USD million,SIM-24
+Demo US,2025,Alpha,25,USD million,SIM-25
+Demo US,2025,Beta,50,USD million,SIM-25
+Demo US,2025,Gamma,25,USD million,SIM-25

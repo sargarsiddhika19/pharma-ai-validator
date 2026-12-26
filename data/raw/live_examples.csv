@@ -1,0 +1,5 @@
+id,claim,entity,field,scope,value,complete
+L01,The original US approval of AKEEGA was on August 11 2023.,AKEEGA,initial_us_date,US NDA216793 original,2023-08-11,Y
+L02,The MAGNITUDE study NCT03748641 is Phase 2.,NCT03748641,design_phase,Registry latest,Phase 2,Y
+L03,The current listing describes the niraparib component as a PARP inhibitor.,AKEEGA / niraparib,named_descriptor,Label lookup,PARP inhibitor,Y
+L04,The registry currently lists NCT03748641 as completed.,NCT03748641,trial_status,Registry latest,Completed,Y

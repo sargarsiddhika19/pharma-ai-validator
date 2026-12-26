@@ -1,0 +1,101 @@
+id,claim,entity,field,scope,value,complete,expected
+E001,niraparib is listed as a CYP17 inhibitor in the 2025 label highlights.,AKEEGA / niraparib,named_descriptor,US label 2025-12,CYP17 inhibitor,Y,Contradicted
+E002,niraparib is listed as a PARP inhibitor in the 2025 label highlights.,AKEEGA / niraparib,named_descriptor,US label 2025-12,PARP inhibitor,Y,Verified
+E003,abiraterone acetate is listed as a CYP17 inhibitor in the 2025 label highlights.,AKEEGA / abiraterone acetate,named_descriptor,US label 2025-12,CYP17 inhibitor,Y,Verified
+E004,abiraterone acetate is listed as a PARP inhibitor in the 2025 label highlights.,AKEEGA / abiraterone acetate,named_descriptor,US label 2025-12,PARP inhibitor,Y,Contradicted
+E005,Original US approval of AKEEGA occurred in 2023.,AKEEGA,approval_year,US NDA216793 original,2023,Y,Verified
+E006,Original US approval of AKEEGA occurred in 2021.,AKEEGA,approval_year,US NDA216793 original,2021,Y,Contradicted
+E007,Original US approval of AKEEGA occurred in 2022.,AKEEGA,approval_year,US NDA216793 original,2022,Y,Contradicted
+E008,Original US approval of AKEEGA occurred in 2024.,AKEEGA,approval_year,US NDA216793 original,2024,Y,Contradicted
+E009,Original US approval of AKEEGA occurred in 2025.,AKEEGA,approval_year,US NDA216793 original,2025,Y,Contradicted
+E010,The protocol title lists Phase 1.,NCT03748641,design_phase,MAGNITUDE protocol amendment 6,Phase 1,Y,Contradicted
+E011,The protocol title lists Phase 3.,NCT03748641,design_phase,MAGNITUDE protocol amendment 6,Phase 3,Y,Verified
+E012,The protocol title lists Phase 4.,NCT03748641,design_phase,MAGNITUDE protocol amendment 6,Phase 4,Y,Contradicted
+E013,Beta market_share for Demo US 2025 equals 50%.,Beta,market_share,Demo US 2025,50%,Y,Verified
+E014,Gamma sales for Demo US 2024 equals 20 USD million.,Gamma,sales,Demo US 2024,20 USD million,Y,Verified
+E015,Alpha growth for Demo US 2024-2025 equals 25%.,Alpha,growth,Demo US 2024-2025,25%,Y,Verified
+E016,Market total for Demo US 2023 equals 80 USD million.,Market,total,Demo US 2023,80 USD million,Y,Verified
+E017,There is a promising outlook.,Market,interpretation,Demo US 2025,promising,Y,Partial
+E018,Gamma sales are estimated at 12% share in 2021.,Gamma,market_share,Demo US 2021,12%,Y,No source
+E019,The label describes an inhibitor.,AKEEGA,named_descriptor,US label 2025-12,inhibitor,N,Partial
+E020,Study phase is Phase 3.,NCT00000000,design_phase,Registry 2000,Phase 3,Y,No source
+E021,Alpha sales is 16.00 USD million for Demo US 2023.,Alpha,sales,Demo US 2023,16.00 USD million,Y,Verified
+E022,Alpha sales is 19.00 USD million for Demo US 2023.,Alpha,sales,Demo US 2023,19.00 USD million,Y,Contradicted
+E023,Alpha sales is 14.00 USD million for Demo US 2023.,Alpha,sales,Demo US 2023,14.00 USD million,Y,Contradicted
+E024,Alpha market_share is 20.00% for Demo US 2023.,Alpha,market_share,Demo US 2023,20.00%,Y,Verified
+E025,Alpha market_share is 23.00% for Demo US 2023.,Alpha,market_share,Demo US 2023,23.00%,Y,Contradicted
+E026,Alpha market_share is 18.00% for Demo US 2023.,Alpha,market_share,Demo US 2023,18.00%,Y,Contradicted
+E027,Beta sales is 44.00 USD million for Demo US 2023.,Beta,sales,Demo US 2023,44.00 USD million,Y,Verified
+E028,Beta sales is 47.00 USD million for Demo US 2023.,Beta,sales,Demo US 2023,47.00 USD million,Y,Contradicted
+E029,Beta sales is 42.00 USD million for Demo US 2023.,Beta,sales,Demo US 2023,42.00 USD million,Y,Contradicted
+E030,Beta market_share is 55.00% for Demo US 2023.,Beta,market_share,Demo US 2023,55.00%,Y,Verified
+E031,Beta market_share is 58.00% for Demo US 2023.,Beta,market_share,Demo US 2023,58.00%,Y,Contradicted
+E032,Beta market_share is 53.00% for Demo US 2023.,Beta,market_share,Demo US 2023,53.00%,Y,Contradicted
+E033,Gamma sales is 20.00 USD million for Demo US 2023.,Gamma,sales,Demo US 2023,20.00 USD million,Y,Verified
+E034,Gamma sales is 23.00 USD million for Demo US 2023.,Gamma,sales,Demo US 2023,23.00 USD million,Y,Contradicted
+E035,Gamma sales is 18.00 USD million for Demo US 2023.,Gamma,sales,Demo US 2023,18.00 USD million,Y,Contradicted
+E036,Gamma market_share is 25.00% for Demo US 2023.,Gamma,market_share,Demo US 2023,25.00%,Y,Verified
+E037,Gamma market_share is 28.00% for Demo US 2023.,Gamma,market_share,Demo US 2023,28.00%,Y,Contradicted
+E038,Gamma market_share is 23.00% for Demo US 2023.,Gamma,market_share,Demo US 2023,23.00%,Y,Contradicted
+E039,Alpha sales is 20.00 USD million for Demo US 2024.,Alpha,sales,Demo US 2024,20.00 USD million,Y,Verified
+E040,Alpha sales is 23.00 USD million for Demo US 2024.,Alpha,sales,Demo US 2024,23.00 USD million,Y,Contradicted
+E041,Alpha sales is 18.00 USD million for Demo US 2024.,Alpha,sales,Demo US 2024,18.00 USD million,Y,Contradicted
+E042,Alpha market_share is 22.22% for Demo US 2024.,Alpha,market_share,Demo US 2024,22.22%,Y,Verified
+E043,Alpha market_share is 25.22% for Demo US 2024.,Alpha,market_share,Demo US 2024,25.22%,Y,Contradicted
+E044,Alpha market_share is 20.22% for Demo US 2024.,Alpha,market_share,Demo US 2024,20.22%,Y,Contradicted
+E045,Beta sales is 50.00 USD million for Demo US 2024.,Beta,sales,Demo US 2024,50.00 USD million,Y,Verified
+E046,Beta sales is 53.00 USD million for Demo US 2024.,Beta,sales,Demo US 2024,53.00 USD million,Y,Contradicted
+E047,Beta sales is 48.00 USD million for Demo US 2024.,Beta,sales,Demo US 2024,48.00 USD million,Y,Contradicted
+E048,Beta market_share is 55.56% for Demo US 2024.,Beta,market_share,Demo US 2024,55.56%,Y,Verified
+E049,Beta market_share is 58.56% for Demo US 2024.,Beta,market_share,Demo US 2024,58.56%,Y,Contradicted
+E050,Beta market_share is 53.56% for Demo US 2024.,Beta,market_share,Demo US 2024,53.56%,Y,Contradicted
+E051,Gamma sales is 20.00 USD million for Demo US 2024.,Gamma,sales,Demo US 2024,20.00 USD million,Y,Verified
+E052,Gamma sales is 23.00 USD million for Demo US 2024.,Gamma,sales,Demo US 2024,23.00 USD million,Y,Contradicted
+E053,Gamma sales is 18.00 USD million for Demo US 2024.,Gamma,sales,Demo US 2024,18.00 USD million,Y,Contradicted
+E054,Gamma market_share is 22.22% for Demo US 2024.,Gamma,market_share,Demo US 2024,22.22%,Y,Verified
+E055,Gamma market_share is 25.22% for Demo US 2024.,Gamma,market_share,Demo US 2024,25.22%,Y,Contradicted
+E056,Gamma market_share is 20.22% for Demo US 2024.,Gamma,market_share,Demo US 2024,20.22%,Y,Contradicted
+E057,Alpha sales is 25.00 USD million for Demo US 2025.,Alpha,sales,Demo US 2025,25.00 USD million,Y,Verified
+E058,Alpha sales is 28.00 USD million for Demo US 2025.,Alpha,sales,Demo US 2025,28.00 USD million,Y,Contradicted
+E059,Alpha sales is 23.00 USD million for Demo US 2025.,Alpha,sales,Demo US 2025,23.00 USD million,Y,Contradicted
+E060,Alpha market_share is 25.00% for Demo US 2025.,Alpha,market_share,Demo US 2025,25.00%,Y,Verified
+E061,Alpha market_share is 28.00% for Demo US 2025.,Alpha,market_share,Demo US 2025,28.00%,Y,Contradicted
+E062,Alpha market_share is 23.00% for Demo US 2025.,Alpha,market_share,Demo US 2025,23.00%,Y,Contradicted
+E063,Beta sales is 50.00 USD million for Demo US 2025.,Beta,sales,Demo US 2025,50.00 USD million,Y,Verified
+E064,Beta sales is 53.00 USD million for Demo US 2025.,Beta,sales,Demo US 2025,53.00 USD million,Y,Contradicted
+E065,Beta sales is 48.00 USD million for Demo US 2025.,Beta,sales,Demo US 2025,48.00 USD million,Y,Contradicted
+E066,Beta market_share is 50.00% for Demo US 2025.,Beta,market_share,Demo US 2025,50.00%,Y,Verified
+E067,Beta market_share is 53.00% for Demo US 2025.,Beta,market_share,Demo US 2025,53.00%,Y,Contradicted
+E068,Beta market_share is 48.00% for Demo US 2025.,Beta,market_share,Demo US 2025,48.00%,Y,Contradicted
+E069,Gamma sales is 25.00 USD million for Demo US 2025.,Gamma,sales,Demo US 2025,25.00 USD million,Y,Verified
+E070,Gamma sales is 28.00 USD million for Demo US 2025.,Gamma,sales,Demo US 2025,28.00 USD million,Y,Contradicted
+E071,Gamma sales is 23.00 USD million for Demo US 2025.,Gamma,sales,Demo US 2025,23.00 USD million,Y,Contradicted
+E072,Gamma market_share is 25.00% for Demo US 2025.,Gamma,market_share,Demo US 2025,25.00%,Y,Verified
+E073,Gamma market_share is 28.00% for Demo US 2025.,Gamma,market_share,Demo US 2025,28.00%,Y,Contradicted
+E074,Gamma market_share is 23.00% for Demo US 2025.,Gamma,market_share,Demo US 2025,23.00%,Y,Contradicted
+E075,Alpha has 7% share in 2019.,Alpha,market_share,Demo US 2019,7%,Y,No source
+E076,Alpha has 7% share in 2020.,Alpha,market_share,Demo US 2020,7%,Y,No source
+E077,Alpha has 7% share in 2021.,Alpha,market_share,Demo US 2021,7%,Y,No source
+E078,Alpha has 7% share in 2022.,Alpha,market_share,Demo US 2022,7%,Y,No source
+E079,Beta has 7% share in 2019.,Beta,market_share,Demo US 2019,7%,Y,No source
+E080,Beta has 7% share in 2020.,Beta,market_share,Demo US 2020,7%,Y,No source
+E081,Beta has 7% share in 2021.,Beta,market_share,Demo US 2021,7%,Y,No source
+E082,Beta has 7% share in 2022.,Beta,market_share,Demo US 2022,7%,Y,No source
+E083,Gamma has 7% share in 2019.,Gamma,market_share,Demo US 2019,7%,Y,No source
+E084,Gamma has 7% share in 2020.,Gamma,market_share,Demo US 2020,7%,Y,No source
+E085,Gamma has 7% share in 2021.,Gamma,market_share,Demo US 2021,7%,Y,No source
+E086,Gamma has 7% share in 2022.,Gamma,market_share,Demo US 2022,7%,Y,No source
+E087,Original US approval date for AKEEGA is 2021-08-11.,AKEEGA,initial_us_date,US NDA216793 original,2021-08-11,Y,Contradicted
+E088,Original US approval date for AKEEGA is 2023-08-10.,AKEEGA,initial_us_date,US NDA216793 original,2023-08-10,Y,Contradicted
+E089,Original US approval date for AKEEGA is 2023-12-12.,AKEEGA,initial_us_date,US NDA216793 original,2023-12-12,Y,Contradicted
+E090,Original US approval date for AKEEGA is 2023-08-12.,AKEEGA,initial_us_date,US NDA216793 original,2023-08-12,Y,Contradicted
+E091,Original US approval date for AKEEGA is 2022-03-05.,AKEEGA,initial_us_date,US NDA216793 original,2022-03-05,Y,Contradicted
+E092,Original US approval date for AKEEGA is 2024-01-01.,AKEEGA,initial_us_date,US NDA216793 original,2024-01-01,Y,Contradicted
+E093,The label covers mCRPC.,AKEEGA,indication,US label 2025-12,mCRPC,N,Partial
+E094,The label covers mCSPC.,AKEEGA,indication,US label 2025-12,mCSPC,N,Partial
+E095,The label covers prostate cancer.,AKEEGA,indication,US label 2025-12,prostate cancer,N,Partial
+E096,The label covers mCRPC / BRCA.,AKEEGA,indication,US label 2025-12,mCRPC / BRCA,N,Partial
+E097,The label covers mCSPC / BRCA2.,AKEEGA,indication,US label 2025-12,mCSPC / BRCA2,N,Partial
+E098,The label covers mCRPC / adults.,AKEEGA,indication,US label 2025-12,mCRPC / adults,N,Partial
+E099,The label covers mCSPC / adults.,AKEEGA,indication,US label 2025-12,mCSPC / adults,N,Partial
+E100,The label covers mCRPC / with prednisone.,AKEEGA,indication,US label 2025-12,mCRPC / with prednisone,N,Partial
